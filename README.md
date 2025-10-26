@@ -1,0 +1,2 @@
+# RustNet
+Free DDnet client
